@@ -11,8 +11,8 @@ file.close()
 #2
 fayl = open("data.txt", "r")
 txt = fayl.read()
-fayl.close()
 print(txt.upper())
+fayl.close()
 #3
 file = open("data.txt", "w")
 for i in range(5):
@@ -30,4 +30,5 @@ text.close()
 new = input("filega yangi text qo'shing: ")
 file = open("data.txt", "a")  
 file.write(new)
+
 file.close()
